@@ -1,6 +1,7 @@
 from deck_of_cards import create_deck_cards, mixing, division
 from player_settings import show_cards_player, user_selection, exchange
-from winnings_management import winnings_management, max_, int_shape
+from winnings_management import winnings_management, max_, int_shape,poker_values
+
 
 
 def start():
@@ -37,8 +38,15 @@ def start():
             return "player win"
         elif win_player<win_computer:
             return "computer win"
-        # elif win_player == win_computer:
-        #     winner = 
+        elif win_player == win_computer:
+            winner_pl = sorted(player, key=lambda p: player.count(p),reverse=True)
+            winner_co = sorted(computer, key=lambda c: computer.count(c),reverse=True)
+            if winner_pl[0]>winner_co[0]:
+                return "player win"
+            elif winner_pl[0]<winner_co[0]:
+                return "computer win"
+
+
 
 
 
