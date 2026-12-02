@@ -37,6 +37,8 @@ def start():
             return "player win"
         elif win_player<win_computer:
             return "computer win"
+        # elif win_player == win_computer:
+        #     winner = 
 
 
 
